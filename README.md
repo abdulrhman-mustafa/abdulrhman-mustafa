@@ -1,139 +1,158 @@
-<!-- Welcome -->
-<h1 align="center">Hi there <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
-<h3 align="center">I'm Abdulrahman Mustafa — Full Stack Developer</h3>
-
-<!-- Typing Text -->
+<!-- ========================= HEADER ========================= -->
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&duration=2500&pause=800&size=20&color=39FF14&background=000000&center=true&vCenter=true&width=560&lines=%3E+I'm+a+Full+Stack+Developer;%3E+React+%7C+Next.js+%7C+TypeScript;%3E+NestJS+%7C+Express+%7C+GraphQL+%7C+Prisma;%3E+SQL+%26+NoSQL+Databases;%3E+Building+scalable+web+apps+end-to-end" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:39FF14&height=220&section=header&text=Abdulrahman%20Mustafa&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer%20%E2%80%A2%201.5%2B%20Years%20of%20Experience&descSize=18&descAlignY=58&animation=fadeIn" width="100%" />
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://YOUR_PORTFOLIO"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" /></a>
-  <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&style=for-the-badge&color=39FF14&label=Profile+Views" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=39FF14&center=true&vCenter=true&width=620&lines=Building+scalable+web+apps+end-to-end;React+%E2%80%A2+Next.js+%E2%80%A2+TypeScript;NestJS+%E2%80%A2+Express+%E2%80%A2+GraphQL+%E2%80%A2+Prisma;PostgreSQL+%E2%80%A2+MongoDB+%E2%80%A2+Redis;Clean+code.+Fast+apps.+Great+UX." alt="Typing SVG" />
 </p>
 
----
-
-<h2 align="left">About me</h2>
-
-<p align="left">
-💻 I'm a <strong>Full Stack Developer</strong> who builds scalable, high-performance web applications end-to-end — from pixel-perfect interfaces to secure, well-structured APIs and databases.<br><br>
-
-🎨 <strong>Front-End:</strong> I craft modern, responsive and accessible UIs with React, Next.js and TypeScript, turning designs into clean, maintainable, production-ready code.<br><br>
-
-🛠️ <strong>Back-End:</strong> I design and build RESTful & GraphQL APIs using <strong>NestJS</strong> and <strong>Express</strong>, with <strong>Prisma</strong> as my go-to ORM, plus TypeORM and Mongoose when the project needs them.<br><br>
-
-🗄️ <strong>Databases:</strong> Comfortable with both SQL and NoSQL — PostgreSQL, MySQL, MongoDB, Redis, SQLite, Supabase and Firebase — including schema design, relations, indexing, migrations and query optimization.<br><br>
-
-🔐 <strong>I have strong experience with:</strong><br>
-• Authentication & authorization (JWT, OAuth, refresh tokens, role-based access)<br>
-• Clean, modular architecture (modules, services, DTOs, validation, guards)<br>
-• Real-time features with WebSockets / Socket.io<br>
-• Caching with Redis, file uploads, payments integration and third-party APIs<br>
-• API documentation with Swagger & testing with Jest<br>
-• Docker, CI/CD pipelines and deployment<br><br>
-
-⚡ <strong>What I care about:</strong> performance, clean code, SEO with Next.js, reusable components, and great UX with smooth animations and micro-interactions.<br><br>
-
-🧠 I believe in <strong>learning by building</strong> — I've shipped dashboards, landing pages, e-commerce platforms and full-featured web apps, working closely with designers and other developers.<br><br>
-
-🤝 <strong>Open to remote roles, freelance projects and impactful collaborations.</strong>
+<p align="center">
+  <a href="https://github.com/abdulrhman-mustafa?tab=followers"><img src="https://img.shields.io/github/followers/abdulrhman-mustafa?label=Followers&style=for-the-badge&color=39FF14&labelColor=0d1117&logo=github" /></a>
+  <img src="https://komarev.com/ghpvc/?username=abdulrhman-mustafa&style=for-the-badge&color=39FF14&label=Profile+Views" />
+  <img src="https://img.shields.io/badge/Open%20to-Work-39FF14?style=for-the-badge&labelColor=0d1117" />
 </p>
 
-<div align="center">
-  <img height="200" src="https://camo.githubusercontent.com/41935d0f324d6684b781fbd9c63e622d0535df53f8e248ef81bebbffc637188d/68747470733a2f2f6d656469612e67697068792e636f6d2f6d656469612f53576f536b4e36447854737a71494b4571762f67697068792e676966" />
-</div>
+<br/>
 
----
+<!-- ========================= ABOUT ========================= -->
+## 👨‍💻 About Me
 
-<h2 align="left">Tech Stack</h2>
+I'm a **Full Stack Developer** with **1.5+ years of hands-on experience** building production-ready web applications from the ground up — from fast, accessible interfaces to secure, well-architected APIs and databases.
 
-<h4 align="left">🎨 Front-End</h4>
-<p align="left">
+I enjoy owning features end-to-end: designing the data model, building the API, and shipping a polished UI on top of it. I care deeply about **clean architecture, performance, and developer experience**, and I write code that teams can read, test, and scale.
+
+```ts
+const abdulrahman = {
+  role:        "Full Stack Developer",
+  experience:  "1.5+ years",
+  frontend:    ["React", "Next.js", "TypeScript", "Redux Toolkit", "React Query", "Tailwind CSS"],
+  backend:     ["Node.js", "NestJS", "Express", "GraphQL", "REST APIs", "WebSockets"],
+  databases:   ["PostgreSQL", "MySQL", "MongoDB", "Redis", "SQLite", "Supabase", "Firebase"],
+  orm:         ["Prisma", "TypeORM", "Mongoose"],
+  devops:      ["Docker", "GitHub Actions", "Nginx", "Linux", "Vercel"],
+  focus:       "Scalable architecture • Performance • Clean code",
+  openTo:      ["Full-time (Remote)", "Freelance", "Collaborations"],
+};
+```
+
+<br/>
+
+<!-- ========================= WHAT I DO ========================= -->
+## 🚀 What I Do
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🎨 Front-End</h3>
+      <ul>
+        <li>Responsive, accessible UIs with <b>React</b> & <b>Next.js</b></li>
+        <li>SSR / SSG and SEO optimization</li>
+        <li>State management with <b>Redux Toolkit</b> & <b>React Query</b></li>
+        <li>Reusable component systems & design-to-code</li>
+        <li>Smooth animations and micro-interactions</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🛠️ Back-End</h3>
+      <ul>
+        <li>REST & <b>GraphQL</b> APIs with <b>NestJS</b> and <b>Express</b></li>
+        <li>Database design, relations & migrations with <b>Prisma</b></li>
+        <li>Auth: JWT, refresh tokens, OAuth, role-based access</li>
+        <li>Real-time features with WebSockets / Socket.io</li>
+        <li>Caching with Redis, Swagger docs, testing with Jest</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🗄️ Databases</h3>
+      <ul>
+        <li>SQL: PostgreSQL, MySQL, SQLite</li>
+        <li>NoSQL: MongoDB, Redis, Firebase</li>
+        <li>Schema design, indexing & query optimization</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3>⚙️ DevOps & Delivery</h3>
+      <ul>
+        <li>Containerization with <b>Docker</b></li>
+        <li>CI/CD pipelines with <b>GitHub Actions</b></li>
+        <li>Deployment on Vercel, Netlify & Linux servers</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+<!-- ========================= TECH STACK ========================= -->
+## 🧰 Tech Stack
+
+<h4>Front-End</h4>
+<p>
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,redux,tailwind,sass,bootstrap,materialui&perline=11" />
 </p>
 
-<h4 align="left">🛠️ Back-End</h4>
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,graphql,apollo,prisma,sequelize&perline=11" />
+<h4>Back-End</h4>
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,graphql,apollo,prisma&perline=11" />
 </p>
 
-<h4 align="left">🗄️ Databases & Caching</h4>
-<p align="left">
+<h4>Databases</h4>
+<p>
   <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,sqlite,supabase,firebase&perline=11" />
 </p>
 
-<h4 align="left">🚀 DevOps & Cloud</h4>
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=docker,nginx,linux,githubactions,aws,vercel,netlify&perline=11" />
+<h4>DevOps & Tools</h4>
+<p>
+  <img src="https://skillicons.dev/icons?i=docker,githubactions,nginx,linux,vercel,netlify,git,github,postman,jest,vite,vscode&perline=12" />
 </p>
 
-<h4 align="left">🧰 Tools & Workflow</h4>
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,gitlab,postman,jest,vite,npm,pnpm,vscode&perline=11" />
+<p>
+  <img src="https://img.shields.io/badge/TypeORM-FE0803?style=for-the-badge&logo=typeorm&logoColor=white" />
+  <img src="https://img.shields.io/badge/Mongoose-880000?style=for-the-badge&logo=mongoose&logoColor=white" />
+  <img src="https://img.shields.io/badge/Socket.io-010101?style=for-the-badge&logo=socketdotio&logoColor=white" />
+  <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" />
+  <img src="https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black" />
+  <img src="https://img.shields.io/badge/React_Query-FF4154?style=for-the-badge&logo=reactquery&logoColor=white" />
+  <img src="https://img.shields.io/badge/Zod-3E67B1?style=for-the-badge&logo=zod&logoColor=white" />
 </p>
 
-<p align="left">
-  <img src="https://img.shields.io/badge/TypeORM-FE0803?style=flat-square&logo=typeorm&logoColor=white" />
-  <img src="https://img.shields.io/badge/Mongoose-880000?style=flat-square&logo=mongoose&logoColor=white" />
-  <img src="https://img.shields.io/badge/Socket.io-010101?style=flat-square&logo=socketdotio&logoColor=white" />
-  <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" />
-  <img src="https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black" />
-  <img src="https://img.shields.io/badge/React_Query-FF4154?style=flat-square&logo=reactquery&logoColor=white" />
-  <img src="https://img.shields.io/badge/Zod-3E67B1?style=flat-square&logo=zod&logoColor=white" />
-  <img src="https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white" />
-</p>
+<br/>
 
----
-
-<h2 align="left">📊 GitHub Stats</h2>
+<!-- ========================= STATS ========================= -->
+## 📊 GitHub Analytics
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=abdulrhman-mustafa&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&bg_color=0d1117&title_color=39FF14&icon_color=39FF14" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abdulrhman-mustafa&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&bg_color=0d1117&title_color=39FF14" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" />
+  <img src="https://streak-stats.demolab.com?user=abdulrhman-mustafa&theme=tokyonight&hide_border=true&background=0d1117&ring=39FF14&fire=39FF14&currStreakLabel=39FF14" />
 </p>
 
----
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=abdulrhman-mustafa&bg_color=0d1117&color=39FF14&line=39FF14&point=ffffff&area=true&hide_border=true" />
+</p>
 
+<br/>
+
+<!-- ========================= SNAKE ========================= -->
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake-dark.svg" />
-    <img alt="Snake Game" src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abdulrhman-mustafa/abdulrhman-mustafa/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/abdulrhman-mustafa/abdulrhman-mustafa/output/github-contribution-grid-snake.svg" />
+    <img alt="Contribution snake" src="https://raw.githubusercontent.com/abdulrhman-mustafa/abdulrhman-mustafa/output/github-contribution-grid-snake-dark.svg" />
   </picture>
 </p>
 
-name: Generate Snake
+<!-- ========================= FOOTER ========================= -->
+<p align="center">
+  <b>🤝 Open to remote roles, freelance projects, and impactful collaborations.</b>
+</p>
 
-on:
-  schedule:
-    - cron: "0 */12 * * *"
-  workflow_dispatch:
-  push:
-    branches: [main]
-
-permissions:
-  contents: write
-
-jobs:
-  generate:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: Platane/snk@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
-
-      - uses: crazy-max/ghaction-github-pages@v4
-        with:
-          target_branch: output
-          build_dir: dist
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:39FF14,50:203a43,100:0f2027&height=120&section=footer" width="100%" />
+</p>
