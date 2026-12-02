@@ -37,11 +37,12 @@
 <p>
   <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,redux&perline=12" alt="Frontend" /><br/>
   <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,graphql,prisma&perline=12" alt="Backend" /><br/>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis&perline=12" alt="Databases" /><br/>
-  <img src="https://skillicons.dev/icons?i=docker,git,github,postman,vscode&perline=12" alt="Tools" />
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,sqlite,supabase,firebase&perline=12" alt="Databases" /><br/>
+  <img src="https://skillicons.dev/icons?i=docker,githubactions,nginx,linux,git,github,postman,vscode&perline=12" alt="DevOps and tools" />
 </p>
 
-**Testing:** Vitest · Playwright · **Data & validation:** React Query · Zod · React Hook Form
+**Backend:** WebSockets / Socket.io · TypeORM · Mongoose · JWT & OAuth · Swagger<br/>
+**Testing:** Vitest · Playwright · Jest · **Data & validation:** React Query · Zod · React Hook Form
 
 ### GitHub activity
 
